@@ -60,7 +60,7 @@ const Expenses = () => {
     if (!window.confirm("Delete this expense?")) return;
     try {
       await API.delete(`/expenses/${id}`);
-      setMessage("🗑️ Expense deleted!");
+      setMessage(" Expense deleted!");
       fetchExpenses();
     } catch {
       setMessage("❌ Error deleting expense.");
@@ -70,7 +70,7 @@ const Expenses = () => {
   return (
     <div className="auth-container">
       <div className="auth-card" style={{ maxWidth: "600px", width: "100%" }}>
-        <h2>💰 Expense Tracker</h2>
+        <h2> Expense Tracker</h2>
 
         {/* Add/Edit Form */}
         <form onSubmit={handleSubmit}>
